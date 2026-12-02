@@ -13,13 +13,14 @@
 <header class="wrap topbar">
   <a class="brand" href="./"><img src="icon.png" alt=""><span>Crazy Targets</span></a>
   <nav class="topnav">
-    <a href="./">Home</a>
-    <a href="support.html">Support</a>
-    <a href="privacy.html">Privacy</a>
+    <a href="./" data-ar="الرئيسية">Home</a>
+    <a href="support.html" data-ar="الدعم">Support</a>
+    <a class="hide-s" href="privacy.html" data-ar="الخصوصية">Privacy</a>
+    <button class="lang" type="button" id="lang" aria-label="Switch language">العربية</button>
   </nav>
 </header>
 <main class="wrap doc">
-<div class="sheet">
+<div class="sheet" id="en" lang="en" dir="ltr">
 <h1>Support</h1>
 <p class="dated">Help with Crazy Targets for iPad.</p>
 
@@ -65,16 +66,91 @@
 </details>
 </div>
 </div>
+
+<div class="sheet" id="ar" lang="ar" dir="rtl" hidden>
+<h1>الدعم</h1>
+<p class="dated">مساعدة في لعبة Crazy Targets للآيباد.</p>
+
+<p class="contact">لم تجد إجابتك في الأسفل؟ راسلنا على <a href="mailto:crazytargets.app@gmail.com">crazytargets.app@gmail.com</a> واذكر نوع الآيباد وما الذي حدث. نرد بالعربية أو الإنجليزية.</p>
+
+<div class="faq">
+<details>
+  <summary>كيف نلعب؟</summary>
+  <p>ضع الآيباد مسطحاً على الطاولة، وليجلس كل لاعب عند زاوية. المس كرتك داخل زاويتك الملوّنة وادفعها بإصبعك نحو الهدف. تنطلق الكرة بسرعة حركة إصبعك، فالقوة المناسبة أهم من الضربة القوية.</p>
+  <p>تظهر كرة جديدة في زاويتك كلما احتجت إليها. وعند دخول كرة تُحسب النقطة لصاحب لونها، حتى لو أدخلها لاعب آخر. وقبل بداية الجولة تعرض كل مرحلة بطاقة قصيرة بقواعدها.</p>
+</details>
+<details>
+  <summary>كم لاعباً يمكنهم اللعب، وعلى أي الأجهزة؟</summary>
+  <p>لاعبان أو ثلاثة أو أربعة على آيباد واحد. اللعبة مصممة للآيباد فقط.</p>
+</details>
+<details>
+  <summary>ما المجاني، وماذا يفتح الشراء؟</summary>
+  <p>مرحلتا «الحفرة الدوّارة» و«البطريق والسلة» مجانيتان. وعملية شراء واحدة لمرة واحدة تفتح المراحل الست الأخرى ووضع البطولة. لا إعلانات ولا اشتراكات.</p>
+</details>
+<details>
+  <summary>اشتريت الفتح لكن المراحل ما زالت مقفلة</summary>
+  <p>في الشاشة الرئيسية اضغط «افتح كل المراحل»، ثم اضغط «استعادة المشتريات» أسفل النافذة. تأكد أن الآيباد مسجّل بحساب Apple نفسه الذي تم به الشراء، وأنه متصل بالإنترنت.</p>
+</details>
+<details>
+  <summary>هل يعمل الشراء مع المشاركة العائلية؟</summary>
+  <p>نعم. عند تفعيل مشاركة المشتريات في مجموعة العائلة، تفتح عملية شراء واحدة اللعبة لكل أفراد العائلة. وإن بقيت المراحل مقفلة عند أحدهم، فليضغط «افتح كل المراحل» ثم «استعادة المشتريات».</p>
+</details>
+<details>
+  <summary>كيف أسترد المبلغ؟</summary>
+  <p>المشتريات تتم عبر Apple. يمكنك طلب استرداد المبلغ من <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+</details>
+<details>
+  <summary>كيف أغيّر اللغة أو مدة الجولة أو أسماء اللاعبين؟</summary>
+  <p>افتح «الإعدادات» من الشاشة الرئيسية. يمكنك التبديل بين العربية والإنجليزية، واختيار جولة من دقيقة أو دقيقتين أو ثلاث، وكتابة اسم لكل لون. تبدأ اللعبة بالعربية إذا كانت لغة الآيباد العربية، وبالإنجليزية في غير ذلك.</p>
+</details>
+<details>
+  <summary>الأطفال يخرجون من اللعبة بالسحب</summary>
+  <p>أثناء الجولة تطلب اللعبة سحبتين قبل الخروج منها. ولقفل أقوى استخدم «الوصول الموجّه» (Guided Access): في إعدادات الآيباد افتح «تسهيلات الاستخدام» ثم «الوصول الموجّه»، فعّله وحدد رمز دخول. ثم داخل اللعبة اضغط الزر العلوي ثلاث مرات متتالية واضغط «بدء». وصفحة «ثبات اللعب» في الشاشة الرئيسية فيها الخطوات نفسها.</p>
+</details>
+<details>
+  <summary>لا يوجد صوت</summary>
+  <p>تحقق من مستوى صوت الآيباد وأنه غير مكتوم، فاللعبة تتبع وضع الصامت في الآيباد. ثم افتح «الإعدادات» داخل اللعبة أو قائمة الإيقاف المؤقت، وتحقق من شريطي «الموسيقى» و«الأصوات» ومفتاح «كتم الكل».</p>
+</details>
+</div>
+</div>
 </main>
 <footer class="foot">
   <div class="wrap">
     <span>&copy; 2026 Wayle Missry</span>
     <nav>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy policy</a>
+      <a href="support.html" data-ar="الدعم">Support</a>
+      <a href="privacy.html" data-ar="سياسة الخصوصية">Privacy policy</a>
       <a href="mailto:crazytargets.app@gmail.com">crazytargets.app@gmail.com</a>
     </nav>
   </div>
 </footer>
+<script>
+(function () {
+  // English is the default. The choice is remembered in this browser and shared with the home page.
+  var nodes = document.querySelectorAll('[data-ar]');
+  nodes.forEach(function (n) { n.setAttribute('data-en', n.textContent); });
+  var btn = document.getElementById('lang');
+  var en = document.getElementById('en');
+  var ar = document.getElementById('ar');
+  var titles = { en: document.title, ar: 'الدعم: Crazy Targets' };
+  function apply(lang) {
+    var isAr = lang === 'ar';
+    document.documentElement.lang = isAr ? 'ar' : 'en';
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    nodes.forEach(function (n) { n.textContent = n.getAttribute(isAr ? 'data-ar' : 'data-en'); });
+    en.hidden = isAr;
+    ar.hidden = !isAr;
+    btn.textContent = isAr ? 'English' : 'العربية';
+    document.title = titles[isAr ? 'ar' : 'en'];
+    try { localStorage.setItem('ct-lang', lang); } catch (e) {}
+  }
+  var saved = 'en';
+  try { saved = localStorage.getItem('ct-lang') || 'en'; } catch (e) {}
+  if (saved === 'ar') apply('ar');
+  btn.addEventListener('click', function () {
+    apply(document.documentElement.lang === 'ar' ? 'en' : 'ar');
+  });
+})();
+</script>
 </body>
 </html>
